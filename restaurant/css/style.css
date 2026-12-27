@@ -1,0 +1,98 @@
+:root {
+  --fond: #fbf7ef;
+  --bleu: #14466e;
+  --rouge: #a8361b;
+  --texte: #24201c;
+  --blanc: #ffffff;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { scroll-behavior: smooth; scroll-padding-top: 5rem; }
+
+body { font-family: Georgia, serif; line-height: 1.6; background: var(--fond); color: var(--texte); }
+
+/* Barre de navigation */
+.barre {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem;
+  background: var(--bleu);
+}
+
+.barre a { color: var(--blanc); text-decoration: none; }
+.logo { font-size: 1.4rem; font-weight: bold; }
+nav { display: flex; gap: 1.5rem; }
+
+#btnMenu {
+  display: none;
+  font-size: 1.5rem;
+  background: none;
+  border: none;
+  color: var(--blanc);
+  cursor: pointer;
+}
+
+section { max-width: 65rem; margin: 0 auto; padding: 3rem 1rem; }
+
+#accueil { text-align: center; padding: 5rem 1rem; }
+
+h1 { font-size: 2.5rem; color: var(--bleu); }
+h2 { margin-bottom: 1.5rem; color: var(--bleu); }
+
+.bouton {
+  display: inline-block;
+  margin-top: 1rem;
+  padding: 0.7rem 1.4rem;
+  font: inherit;
+  text-decoration: none;
+  color: var(--blanc);
+  background: var(--rouge);
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+/* Cartes des plats */
+.grille { display: grid; grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr)); gap: 1.5rem; }
+
+.plat img {
+  aspect-ratio: 5 / 3;
+  object-fit: cover;
+}
+
+.plat {
+  padding-bottom: 1rem;
+  text-align: center;
+  background: var(--blanc);
+  border-radius: 8px;
+  overflow: hidden;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.plat:hover { transform: translateY(-6px); box-shadow: 0 8px 20px rgb(0 0 0 / 0.2); }
+.plat img { display: block; width: 100%; height: auto; }
+.plat p { padding: 0 0.75rem; }
+.prix { font-weight: bold; color: var(--rouge); }
+
+/* Formulaire */
+form { display: flex; flex-direction: column; max-width: 25rem; }
+input { padding: 0.5rem; font: inherit; border: 2px solid var(--bleu); border-radius: 4px; }
+input.invalide { border-color: var(--rouge); background: #fde3dd; }
+input.valide { border-color: #2e7d32; background: #e5f5e6; }
+.erreur { min-height: 1.6rem; color: var(--rouge); }
+
+footer { padding: 2rem 1rem; text-align: center; color: var(--blanc); background: var(--bleu); }
+
+/* Mobile : menu  */
+@media (max-width: 40rem) {
+  #btnMenu { display: block; }
+  nav { display: none; width: 100%; flex-direction: column; gap: 0.75rem; padding-top: 1rem; }
+  nav.ouvert { display: flex; }
+  h1 { font-size: 1.8rem; }
+}

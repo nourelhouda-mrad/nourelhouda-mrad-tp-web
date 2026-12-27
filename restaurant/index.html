@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dar El Yasmine, restaurant tunisien</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <header class="barre">
+    <a class="logo" href="#accueil">Dar El Yasmine</a>
+    <button type="button" id="btnMenu" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="menu">☰</button>
+    <nav id="menu" aria-label="Navigation principale">
+      <a href="#accueil">Accueil</a>
+      <a href="#carte">La carte</a>
+      <a href="#apropos">À propos</a>
+      <a href="#reservation">Réservation</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="accueil">
+      <h1>La cuisine tunisienne, comme à la maison</h1>
+      <p>Des plats préparés chaque jour avec des produits du marché.</p>
+      <a class="bouton" href="#reservation">Réserver une table</a>
+    </section>
+
+    <section id="carte">
+      <h2>La carte</h2>
+      <div class="grille">
+        <article class="plat">
+          <img src="images/couscous.webp" alt="Illustration : Couscous à l’agneau" width="300" height="180">
+          <h3>Couscous à l’agneau</h3>
+          <p>Semoule, agneau et légumes de saison.</p>
+          <p class="prix">22 DT</p>
+        </article>
+        <article class="plat">
+          <img src="images/brick_a_l_oeuf.avif" alt="Illustration : Brik à l’œuf" width="300" height="180">
+          <h3>Brik à l’œuf</h3>
+          <p>Feuille croustillante, œuf, thon et câpres.</p>
+          <p class="prix">6 DT</p>
+        </article>
+        <article class="plat">
+          <img src="images/ojja.webp" alt="Illustration : Ojja merguez" width="300" height="180">
+          <h3>Ojja merguez</h3>
+          <p>Tomates, piments, œufs et merguez.</p>
+          <p class="prix">16 DT</p>
+        </article>
+        <article class="plat">
+          <img src="images/makroudh.webp" alt="Illustration : Makroud" width="300" height="180">
+          <h3>Makroud</h3>
+          <p>Gâteau de semoule aux dattes et au miel.</p>
+          <p class="prix">5 DT</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="apropos">
+      <h2>À propos</h2>
+      <p>Au cœur de Tunis, Dar El Yasmine vous accueille dans un décor inspiré des maisons de la médina. Notre cuisine reprend les recettes familiales tunisiennes, préparées avec de l’huile d’olive, des épices et des produits frais. Entre amis ou en famille, venez partager un repas dans une ambiance chaleureuse, au parfum du jasmin.</p>
+    </section>
+
+    <section id="reservation">
+      <h2>Réservation</h2>
+      <form id="formulaire" novalidate>
+        <label for="nom">Nom</label>
+        <input type="text" id="nom" name="nom">
+        <p class="erreur" id="erreurNom" aria-live="polite"></p>
+
+        <label for="date">Date</label>
+        <input type="date" id="date" name="date">
+        <p class="erreur" id="erreurDate" aria-live="polite"></p>
+
+        <label for="personnes">Nombre de personnes (1 à 12)</label>
+        <input type="number" id="personnes" name="personnes" min="1" max="12">
+        <p class="erreur" id="erreurPersonnes" aria-live="polite"></p>
+
+        <button type="submit" class="bouton">Réserver</button>
+        <p id="confirmation" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>Ouvert du mardi au dimanche, de 12 h à 23 h</p>
+    <address>12, rue du Jasmin, Tunis · Téléphone : 00 000 000 · contact@exemple.tn</address>
+  </footer>
+</body>
+</html>

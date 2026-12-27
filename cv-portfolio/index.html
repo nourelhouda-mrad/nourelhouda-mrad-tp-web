@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>CV de Mrad Nour El Houda</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+    <nav class="barre" aria-label="Navigation principale">
+        <ul>
+            <li><a href="#presentation">Présentation</a></li>
+            <li><a href="#formation">Formation</a></li>
+            <li><a href="#vie-associative">Vie associative</a></li>
+            <li><a href="#competences">Compétences</a></li>
+            <li><a href="#projets">Projets</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    <button type="button" id="btn-theme" aria-pressed="false">Mode sombre</button>
+    </nav>
+
+    <header id="presentation" class="entete">
+        <img src="images/photo.jpeg" alt="Photo" width="160" height="160">
+        <div>
+            <h1>Mrad Nour El Houda</h1>
+            <p>Étudiante 2 <sup>ème</sup> année spécialité BI en informatique de gestion à l’ESEN. Je m’intéresse au développement web et à l’économie numérique. Je suis autonome, curieuse et sérieuse.</p>
+        </div>
+    </header>
+
+    <main>
+        <section id="formation">
+            <h2>Formation</h2>
+            <article>
+                <h3>2 <sup>ème</sup> année spécialité BI en licence en informatique de gestion, ESEN</h3>
+                <p>En cours (2026–2027)</p>
+            </article>
+            <article>
+                <h3>Baccalauréat en Sciences Informatiques ( mention Bien )</h3>
+                <p>Promotion : 2025</p>
+            </article>
+            <article>
+                <h3>Certificat de participation <b>Module de l'internalisation de l'entreprise</b></h3>
+                <p>En Janvier 2026- avec INJAZ Tunisia, AFD Groupe, Expertise France, Nawafel</p>
+            </article>
+            <article>
+                <h3>Certificat d'accomplissemnt <b>Introduction to Oracle SQL</b></h3>
+                <p>En October 2026- avec Datacamp</p>
+            </article>
+        </section>
+
+        <section id="vie-associative">
+            <h2>Vie associative</h2>
+            <article>
+                <h3>Membre du HIVE Club ESEN, club de problem solving</h3>
+                <p>Résolution de problèmes d’algorithmique et de programmation en équipe.</p>
+            </article>
+        </section>
+        
+        <section id="competences">
+            <h2>Compétences</h2>
+            <ul class="competences">
+                <li>HTML <span class="jauge"><span class="niveau n80"></span></span></li>
+                <li>CSS <span class="jauge"><span class="niveau n70"></span></span></li>
+                <li>JavaScript <span class="jauge"><span class="niveau n50"></span></span></li>
+                <li>Java <span class="jauge"><span class="niveau n60"></span></span></li>
+            </ul>
+        </section>
+
+        <section id="projets">
+            <h2>Projets</h2>
+            <div class="grille">
+                <article class="carte">
+                    <h3>Gestion de comptes bancaires</h3>
+                    <p>Exercice Java orienté objet : dépôts, retraits, intérêts et découvert.</p>
+                </article>
+                <article class="carte">
+                    <h3>CV en ligne</h3>
+                    <p>Ce site, réalisé en HTML, CSS et JavaScript.</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="contact">
+            <h2>Contact</h2>
+            <form onsubmit="return verifFormulaire()" method="get">
+                <label for="nom">Nom</label>
+                <input type="text" id="nom" name="nom" autocomplete="name">
+                <p class="erreur" id="erreur-nom" aria-live="polite"></p>
+
+                <label for="email">E-mail</label>
+                <input type="email" id="email" name="email" autocomplete="email">
+                <p class="erreur" id="erreur-email" aria-live="polite"></p>
+
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="5"></textarea>
+                <p class="erreur" id="erreur-message" aria-live="polite"></p>
+
+                <button type="submit">Envoyer</button>
+                <p id="confirmation" role="status"></p>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 Mrad Nour El Houda</p>
+    </footer>
+
+    <button type="button" id="btn-haut" hidden>Retour en haut</button>
+</body>
+</html>

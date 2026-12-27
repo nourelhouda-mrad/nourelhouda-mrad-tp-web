@@ -1,0 +1,41 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: system-ui, sans-serif;
+  line-height: 1.5;
+  padding: 1rem;
+  text-align: center;
+  background: #1d1b38;
+  color: #f4f3ff;
+}
+
+main { max-width: 32rem; margin: 1.5rem auto; }
+
+.choix { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.75rem; }
+
+button {
+  padding: 0.8rem 1.2rem;
+  font: inherit;
+  font-size: 1.2rem;
+  color: #1d1b38;
+  background: #ffd166;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+button:hover:enabled { transform: scale(1.08); }
+button:disabled { opacity: 0.4; cursor: default; }
+
+#score { margin-top: 1.5rem; font-size: 1.5rem; font-weight: bold; }
+#resultat { min-height: 3rem; margin: 1rem 0; }
+#resultat.anime { animation: apparition 0.4s ease; }
+
+@keyframes apparition {
+  from { opacity: 0; transform: scale(0.7); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+section { margin-top: 1.5rem; }
+ol { list-style-position: inside; }
